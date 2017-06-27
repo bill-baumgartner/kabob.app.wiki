@@ -36,3 +36,7 @@ NOTE: In the text below, 'host machine' refers to the machine that will host you
 ## KaBOB installation
 Your KaBOB instance will be hosted in a triple-store and the installation steps are semi-specific to the triple-store vendor you choose to use. Below is a list of wiki pages that detail how to install KaBOB for a given triple-store vendor.
 
+* [KaBOB installation (AllegroGraph)](https://github.com/bill-baumgartner/kabob.app/wiki/KaBOB-installation-(AllegroGraph))
+* [KaBOB installation (Stardog)](https://github.com/bill-baumgartner/kabob.app/wiki/KaBOB-installation-(Stardog))
+* Not yet working -- [KaBOB installation (Virtuoso)](https://github.com/bill-baumgartner/kabob.app/wiki/KaBOB-installation-(Virtuoso)----not-ready-for-use)
+
