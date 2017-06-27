@@ -14,7 +14,7 @@ The _kabob.app_ project facilitates the installation and construction of a KaBOB
 
 
 NOTE: In the text below, 'host machine' refers to the machine that will host your KaBOB instance.
-## System Requirements
+## System requirements for the host machine
 * Unix-based OS (the scripts in this project assume availability of a bash shell)
 * The more RAM the better. [TODO: determine reasonable minimums for RAM usage]
 
